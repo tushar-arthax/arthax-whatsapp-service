@@ -1,8 +1,10 @@
 {
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.1070.0",
+    "@aws-sdk/client-s3": "^3.1075.0",
+    "adm-zip": "^0.5.17",
     "axios": "^1.17.0",
     "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "puppeteer": "21.11.0",
     "qrcode": "^1.5.4",
